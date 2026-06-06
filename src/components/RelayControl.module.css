@@ -1,0 +1,44 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.btn {
+  height: 80px;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.btnLabel {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  text-transform: uppercase;
+}
+
+.btnState {
+  font-weight: 700;
+}
+
+.btnOn {
+  background-color: var(--navy-light);
+  color: white;
+  box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05);
+}
+
+.btnOff {
+  background-color: var(--relay-off);
+  color: var(--text-muted);
+  border-color: #e5e7eb;
+}
+
+.btnOff:hover {
+  background-color: #e5e7eb;
+}

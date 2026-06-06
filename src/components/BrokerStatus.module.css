@@ -1,0 +1,59 @@
+.container {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  background-color: var(--navy-mid);
+  padding: 8px 12px;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.badgeText {
+  display: flex;
+  flex-direction: column;
+}
+
+.badgeName {
+  font-size: 10px;
+  text-transform: uppercase;
+  font-weight: 700;
+  opacity: 0.6;
+  line-height: 1;
+  color: white;
+}
+
+.badgeStatus {
+  font-size: 0.75rem;
+  color: white;
+  text-transform: capitalize;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+}
+
+.connected {
+  background-color: var(--dot-green);
+}
+
+.connecting {
+  background-color: var(--dot-yellow);
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.disconnected {
+  background-color: var(--dot-red);
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .5; }
+}

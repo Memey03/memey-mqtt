@@ -1,0 +1,43 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+}
+
+.btn, .stopBtn {
+  flex: 1 1 0%;
+  padding: 12px;
+  border-radius: 0.5rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+}
+
+.inactive {
+  background-color: white;
+  border: 2px solid var(--navy-light);
+  color: var(--navy-light);
+}
+
+.inactive:hover {
+  background-color: #f9fafb;
+}
+
+.active {
+  background-color: var(--navy-light);
+  color: white;
+  border: 2px solid var(--navy-light);
+  box-shadow: 0 0 0 4px #dbeafe;
+}
+
+.stopBtn {
+  background-color: var(--stop-red);
+  color: white;
+  border: none;
+}
+
+.stopBtn:hover {
+  opacity: 0.9;
+}

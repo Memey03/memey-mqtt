@@ -1,0 +1,89 @@
+.card {
+  background-color: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border-left: 4px solid var(--accent);
+  transition: transform 0.1s ease-out;
+}
+
+.pulse {
+  transform: scale(1.01);
+}
+
+.metricWrapper {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.iconWrapper {
+  background-color: var(--bg-page);
+  padding: 20px;
+  border-radius: 9999px;
+  font-size: 2.25rem;
+  line-height: 1;
+}
+
+.label {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+.value {
+  font-size: 3.75rem;
+  font-weight: 900;
+  color: var(--navy-dark);
+  margin: 0;
+  line-height: 1;
+}
+
+.unit {
+  font-size: 1.875rem;
+  font-weight: 400;
+}
+
+.divider {
+  height: 64px;
+  width: 1px;
+  background-color: #f3f4f6;
+}
+
+.telemetryWrapper {
+  text-align: center;
+}
+
+.telemetryLabel {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0 0 4px 0;
+}
+
+.telemetryTime {
+  font-family: monospace;
+  font-size: 0.75rem;
+  background-color: #f9fafb;
+  padding: 4px 8px;
+  border-radius: 0.25rem;
+  border: 1px solid #e5e7eb;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .card {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .divider {
+    width: 64px;
+    height: 1px;
+  }
+}
